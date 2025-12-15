@@ -1,2 +1,2 @@
 # Lightspeed-X-Walmart-Integration
-SKUPlugs simplifies Lightspeed X Walmart integration with real-time inventory sync, order management, and listing automation.
+Automate your [**Lightspeed X (Vend) Walmart integration with SKUPlugs**](https://skuplugs.com/lightspeed-x-series-walmart-integration/) to simplify multichannel selling. Sync inventory, products, pricing, and orders between Lightspeed X POS and Walmart Marketplace in real time. Reduce manual work, avoid overselling, and manage Walmart orders directly from your POS. SKUPlugs provides a reliable Lightspeed X Walmart connector designed for faster growth, better accuracy, and seamless automation for retailers selling online and in-store.
